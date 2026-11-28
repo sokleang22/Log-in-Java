@@ -19,10 +19,10 @@ public class Main {
     public static void main(String[] args) {
         while (true) {
             System.out.println("\n=== Welcome ===");
-            System.out.println("1. Register");
-            System.out.println("2. Log in");
-            System.out.println("3. Exit");
-            System.out.print("Choose an option: ");
+            System.out.println("1. Registers");
+            System.out.println("2. Log in to your account");
+            System.out.println("3. Exit from here");
+            System.out.print("Choose an option down here: ");
 
             String choice = input.nextLine().trim();
             switch (choice) {
@@ -33,7 +33,7 @@ public class Main {
                     login();
                     break;
                 case "3":
-                    System.out.println("Goodbye!");
+                    System.out.println("Goodbye man see you again!");
                     return;
                 default:
                     System.out.println("Please enter 1, 2, or 3.");
